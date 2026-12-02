@@ -73,3 +73,5 @@ bounds, P, NP, reductions) are in `Defs/Base.lean`; each program's own are in it
 `Defs/`. A program's module may import `PEqualNP.Defs.Base` and the pinned library, never this
 file, which imports them all.
 -/
+import PEqualNP.Defs.Represents
+import PEqualNP.Defs.TopForm
